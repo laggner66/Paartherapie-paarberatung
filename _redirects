@@ -1,0 +1,13 @@
+# Netlify Redirects
+# Dokumentation: https://docs.netlify.com/routing/redirects/
+
+# HTTPS Redirect (falls nicht in netlify.toml)
+http://paartherapie-thomas-laggner.netlify.app/*  https://paartherapie-thomas-laggner.netlify.app/:splat  301!
+
+# Alternative URLs zur Hauptseite
+/paartherapie          /          301
+/paar                  /          301
+/therapie              /          301
+
+# 404 Fallback
+/*                     /index.html   404

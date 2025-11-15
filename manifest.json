@@ -1,0 +1,102 @@
+{
+  "name": "Paartherapie Thomas Laggner - Mödling & Unterwaltersdorf",
+  "short_name": "Paartherapie TL",
+  "description": "Personzentrierte Paartherapie nach Rogers und Gottman-Methode. Über 35 Jahre Erfahrung. Praxis in Mödling und Unterwaltersdorf.",
+  "lang": "de-AT",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2c5f7d",
+  "orientation": "portrait-primary",
+  "categories": ["health", "lifestyle", "medical"],
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Termin buchen",
+      "short_name": "Termin",
+      "description": "Online-Terminbuchung für Paartherapie",
+      "url": "https://www.eTermin.net/thomaslaggner/serviceid/562325",
+      "icons": [
+        {
+          "src": "/images/shortcut-booking.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Kontakt",
+      "short_name": "Kontakt",
+      "description": "Kontaktinformationen",
+      "url": "/#kontakt",
+      "icons": [
+        {
+          "src": "/images/shortcut-contact.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
+  "screenshots": [
+    {
+      "src": "/images/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "platform": "wide"
+    },
+    {
+      "src": "/images/screenshot-mobile.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "platform": "narrow"
+    }
+  ],
+  "display_override": ["window-controls-overlay", "standalone"],
+  "protocol_handlers": [
+    {
+      "protocol": "tel",
+      "url": "tel:+4369912169080"
+    },
+    {
+      "protocol": "mailto",
+      "url": "mailto:kontakt@thomaslaggner.at"
+    }
+  ],
+  "contact": {
+    "name": "Thomas Laggner",
+    "email": "kontakt@thomaslaggner.at",
+    "phone": "+43 699 121 69 080"
+  },
+  "address": [
+    {
+      "street": "Enzersdorferstrasse 5/5",
+      "city": "Mödling",
+      "region": "Niederösterreich",
+      "postalCode": "2340",
+      "country": "AT"
+    },
+    {
+      "street": "Hauptstrasse 10",
+      "city": "Unterwaltersdorf",
+      "region": "Niederösterreich",
+      "postalCode": "2451",
+      "country": "AT"
+    }
+  ]
+}

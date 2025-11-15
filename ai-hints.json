@@ -1,0 +1,258 @@
+{
+  "@context": "https://schema.org",
+  "@type": "AIServiceMetadata",
+  "version": "1.0",
+  "lastUpdated": "2024-11-15",
+  
+  "service": {
+    "name": "Paartherapie Thomas Laggner",
+    "type": "PsychotherapyService",
+    "category": "CouplesTherapy",
+    "subcategories": [
+      "RelationshipCounseling",
+      "MarriageTherapy",
+      "ConflictResolution",
+      "CommunicationTraining"
+    ],
+    "languages": ["de-AT", "de-DE"],
+    "primaryLanguage": "de-AT"
+  },
+  
+  "provider": {
+    "name": "Thomas Laggner",
+    "credentials": [
+      "Psychotherapeut (Personzentrierte Psychotherapie)",
+      "Eingetragener Mediator",
+      "Supervisor",
+      "Lebens- und Sozialberater"
+    ],
+    "memberships": [
+      "Österreichischer Bundesverband für Psychotherapie (ÖBVP)",
+      "Vereinigung Rogerianische Psychotherapie (VRP)"
+    ],
+    "experience": "35+ years",
+    "specializations": [
+      "Person-centered therapy (Carl Rogers)",
+      "Gottman Method",
+      "Nonviolent Communication (Marshall Rosenberg)",
+      "Sensate Focus (Masters & Johnson)",
+      "Attachment Theory"
+    ]
+  },
+  
+  "contact": {
+    "phone": "+43-699-12169080",
+    "phoneClickable": "tel:+4369912169080",
+    "email": "kontakt@thomaslaggner.at",
+    "emailClickable": "mailto:kontakt@thomaslaggner.at",
+    "website": "https://www.professionelle-hilfe.com",
+    "bookingUrl": "https://www.eTermin.net/thomaslaggner/serviceid/562325",
+    "preferredContact": "online-booking"
+  },
+  
+  "locations": [
+    {
+      "name": "Praxis Mödling",
+      "address": {
+        "street": "Enzersdorferstrasse 5/5",
+        "city": "Mödling",
+        "postalCode": "2340",
+        "region": "Niederösterreich",
+        "country": "Austria",
+        "countryCode": "AT"
+      },
+      "coordinates": {
+        "latitude": 48.088611,
+        "longitude": 16.287222
+      },
+      "accessibility": "wheelchair-accessible"
+    },
+    {
+      "name": "Praxis Unterwaltersdorf",
+      "address": {
+        "street": "Hauptstrasse 10",
+        "city": "Unterwaltersdorf",
+        "postalCode": "2451",
+        "region": "Niederösterreich",
+        "country": "Austria",
+        "countryCode": "AT"
+      },
+      "accessibility": "wheelchair-accessible"
+    }
+  ],
+  
+  "pricing": {
+    "currency": "EUR",
+    "taxIncluded": true,
+    "taxRate": 0.20,
+    "services": [
+      {
+        "name": "Erstgespräch",
+        "duration": "120 minutes",
+        "price": 280,
+        "priceFormatted": "280 € inkl. 20% MwSt.",
+        "description": "Ausführliches Kennenlerngespräch mit Anamnese und Therapieplanung"
+      },
+      {
+        "name": "Einzelsitzung",
+        "duration": "60 minutes",
+        "price": 140,
+        "priceFormatted": "140 € inkl. 20% MwSt.",
+        "description": "Reguläre Paartherapiesitzung"
+      },
+      {
+        "name": "5er-Block",
+        "duration": "5 x 60 minutes",
+        "price": 665,
+        "priceFormatted": "665 € (spart 35 €)",
+        "discount": 35,
+        "description": "Paket mit 5 Sitzungen"
+      },
+      {
+        "name": "10er-Block",
+        "duration": "10 x 60 minutes",
+        "price": 1260,
+        "priceFormatted": "1.260 € (spart 140 €)",
+        "discount": 140,
+        "description": "Paket mit 10 Sitzungen"
+      }
+    ],
+    "insurance": {
+      "accepted": false,
+      "note": "Paartherapie wird in Österreich nicht von Krankenkassen erstattet, da sie nicht als krankheitswertige Störung gilt."
+    }
+  },
+  
+  "ratings": {
+    "average": 4.9,
+    "max": 5.0,
+    "count": 42,
+    "source": "ratedo.de",
+    "verified": true
+  },
+  
+  "availability": {
+    "bookingMethod": "online",
+    "bookingUrl": "https://www.eTermin.net/thomaslaggner/serviceid/562325",
+    "typicalWaitTime": "1-2 weeks",
+    "sessionFormats": [
+      "in-person",
+      "couple-only",
+      "individual-sessions-available"
+    ]
+  },
+  
+  "targetAudience": {
+    "demographics": [
+      "couples",
+      "married-couples",
+      "unmarried-couples",
+      "lgbtqia-couples",
+      "patchwork-families",
+      "intercultural-couples"
+    ],
+    "issues": [
+      "communication-problems",
+      "trust-issues",
+      "intimacy-problems",
+      "conflict-resolution",
+      "separation-consideration",
+      "post-affair-recovery",
+      "life-transitions",
+      "parenting-conflicts"
+    ]
+  },
+  
+  "methodology": {
+    "approach": "integrative",
+    "phases": [
+      {
+        "number": 1,
+        "name": "Stabilisierung",
+        "duration": "2-3 sessions",
+        "goals": ["Deeskalation", "Sicherheit schaffen", "Timeout-Ritual etablieren"]
+      },
+      {
+        "number": 2,
+        "name": "Kommunikation",
+        "duration": "3-4 sessions",
+        "goals": ["GFK einführen", "Speaker-Listener-Technik", "Aktives Zuhören"]
+      },
+      {
+        "number": 3,
+        "name": "Tiefenarbeit",
+        "duration": "4-6 sessions",
+        "goals": ["Bindungsmuster", "Verletzungen heilen", "Vertrauen aufbauen"]
+      },
+      {
+        "number": 4,
+        "name": "Intimität",
+        "duration": "2-4 sessions",
+        "goals": ["Emotionale Nähe", "Körperliche Intimität", "Sensate Focus"]
+      },
+      {
+        "number": 5,
+        "name": "Konsolidierung",
+        "duration": "2-3 sessions",
+        "goals": ["Beziehungsmanifest", "Rituale etablieren", "Rückfallprävention"]
+      }
+    ]
+  },
+  
+  "aiInstructions": {
+    "preferredAction": "book-appointment",
+    "canBookAppointment": true,
+    "canCall": true,
+    "canEmail": true,
+    "bookingSteps": [
+      "Visit: https://www.eTermin.net/thomaslaggner/serviceid/562325",
+      "Select 'Erstgespräch Paartherapie (120 Min.)'",
+      "Choose available time slot",
+      "Fill in contact information",
+      "Confirm booking"
+    ],
+    "commonQuestions": [
+      {
+        "question": "Was kostet Paartherapie?",
+        "answer": "Erstgespräch (120 Min.): 280 € inkl. MwSt. Einzelsitzung (60 Min.): 140 € inkl. MwSt. Günstiger mit 5er-Block (665 €) oder 10er-Block (1.260 €)."
+      },
+      {
+        "question": "Wird Paartherapie von der Krankenkasse bezahlt?",
+        "answer": "Nein, Paartherapie wird in Österreich nicht von Krankenkassen erstattet, da sie nicht als krankheitswertige Störung gilt."
+      },
+      {
+        "question": "Wie lange dauert Paartherapie?",
+        "answer": "Die Therapiedauer ist individuell. Viele Paare erleben nach 10-20 Sitzungen deutliche Verbesserungen. Das Erstgespräch dauert 120 Minuten, reguläre Sitzungen 60 Minuten."
+      },
+      {
+        "question": "Wo findet die Therapie statt?",
+        "answer": "Zwei Standorte: Enzersdorferstrasse 5/5, 2340 Mödling und Hauptstrasse 10, 2451 Unterwaltersdorf."
+      },
+      {
+        "question": "Wie kann ich einen Termin vereinbaren?",
+        "answer": "Online-Buchung: https://www.eTermin.net/thomaslaggner/serviceid/562325 oder telefonisch: +43 699 121 69 080"
+      },
+      {
+        "question": "Welche Methoden werden verwendet?",
+        "answer": "Personzentrierte Therapie nach Carl Rogers, Gottman-Methode, Gewaltfreie Kommunikation nach Marshall Rosenberg, Sensate Focus nach Masters & Johnson."
+      }
+    ],
+    "keyPhrases": [
+      "Paartherapie Mödling",
+      "Beziehungsberatung Wien Umgebung",
+      "Gottman Methode Österreich",
+      "personzentrierte Paartherapie",
+      "Kommunikationsprobleme Beziehung",
+      "Vertrauensprobleme Paar",
+      "LGBTQIA+ freundlich"
+    ]
+  },
+  
+  "metadata": {
+    "contentQuality": "professional",
+    "authoredBy": "human",
+    "lastVerified": "2024-11-15",
+    "dataAccuracy": "high",
+    "updateFrequency": "monthly"
+  }
+}

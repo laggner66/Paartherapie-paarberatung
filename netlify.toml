@@ -1,0 +1,82 @@
+# Netlify Configuration für Paartherapie-Website
+# Thomas Laggner - www.professionelle-hilfe.com
+
+[build]
+  # Kein Build-Prozess nötig (reine HTML-Seite)
+  publish = "."
+  
+[build.environment]
+  # Node Version (falls später benötigt)
+  NODE_VERSION = "18"
+
+# HTTP Headers für Sicherheit, Performance und AI-Browser
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Sicherheit
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    
+    # Performance - Cache für statische Assets
+    Cache-Control = "public, max-age=3600"
+    
+    # Permissions Policy
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+    
+    # AI-Browser & Agent Hints
+    X-AI-Content = "human-authored"
+    X-AI-Purpose = "professional-service, healthcare"
+    X-Robots-Tag = "index, follow, max-snippet:-1, max-image-preview:large"
+    
+    # Content Type für AI-Parsing
+    Content-Language = "de-AT"
+    X-Content-Language = "de-AT"
+
+# Cache für HTML (kürzere Zeit wegen Updates)
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=600"
+    Link = "</manifest.json>; rel=manifest, </ai-hints.json>; rel=alternate; type=application/json"
+
+# AI-Metadata JSON Headers
+[[headers]]
+  for = "/ai-hints.json"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+    Cache-Control = "public, max-age=86400"
+    Access-Control-Allow-Origin = "*"
+    X-Content-Type-Options = "nosniff"
+
+# Manifest JSON Headers
+[[headers]]
+  for = "/manifest.json"
+  [headers.values]
+    Content-Type = "application/manifest+json; charset=utf-8"
+    Cache-Control = "public, max-age=86400"
+
+# HTTPS Redirect
+[[redirects]]
+  from = "http://paartherapie-thomas-laggner.netlify.app/*"
+  to = "https://paartherapie-thomas-laggner.netlify.app/:splat"
+  status = 301
+  force = true
+
+# 404 Error Handling
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 404
+
+# Alternativ-URLs (falls gewünscht)
+# [[redirects]]
+#   from = "/paartherapie"
+#   to = "/"
+#   status = 301
+
+# [[redirects]]
+#   from = "/paar"
+#   to = "/"
+#   status = 301

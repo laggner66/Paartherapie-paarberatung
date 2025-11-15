@@ -1,0 +1,221 @@
+# robots.txt für Paartherapie Thomas Laggner
+# Optimiert für Google, Bing, KI-Suchmaschinen und KI-Browser (2024)
+
+User-agent: *
+Allow: /
+
+# === TRADITIONELLE SUCHMASCHINEN ===
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# === KI-SUCHMASCHINEN / LLM CRAWLER ===
+
+# OpenAI (ChatGPT, GPT-4)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic (Claude)
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Google AI (Gemini, Bard)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Common Crawl (verwendet von vielen AI-Systemen)
+User-agent: CCBot
+Allow: /
+
+# Meta AI
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Cohere AI
+User-agent: cohere-ai
+Allow: /
+
+# === KI-BROWSER & AI-AGENTS (2024) ===
+
+# Arc Browser AI
+User-agent: ArcBot
+Allow: /
+
+User-agent: Arc-AI
+Allow: /
+
+# Opera AI Browser
+User-agent: Opera-AI
+Allow: /
+
+User-agent: OperaBot
+Allow: /
+
+# Microsoft Edge Copilot
+User-agent: EdgeBot
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+# Brave AI (Leo)
+User-agent: BraveBot
+Allow: /
+
+User-agent: Brave-AI
+Allow: /
+
+# DuckDuckGo AI Chat
+User-agent: DuckAssistBot
+Allow: /
+
+# You.com AI Search
+User-agent: YouBot
+Allow: /
+
+# Neeva AI Search
+User-agent: NeevaBot
+Allow: /
+
+# Kagi AI Search
+User-agent: Kagi-Bot
+Allow: /
+
+# Phind AI Search
+User-agent: PhindBot
+Allow: /
+
+# === AI RESEARCH & INDEXING ===
+
+# Semantic Scholar (academic AI)
+User-agent: SemanticScholarBot
+Allow: /
+
+# Internet Archive
+User-agent: ia_archiver
+Allow: /
+
+# Research crawlers
+User-agent: ResearchBot
+Allow: /
+
+User-agent: AcademicBot
+Allow: /
+
+# === VOICE ASSISTANTS ===
+
+# Amazon Alexa
+User-agent: ia_archiver-web.archive.org
+Allow: /
+
+# Google Assistant
+User-agent: Googlebot-Mobile
+Allow: /
+
+# Apple Siri
+User-agent: Applebot
+Allow: /
+
+# === SPECIALIZED AI AGENTS ===
+
+# Atlas (AI Browser - 2024)
+User-agent: AtlasBot
+Allow: /
+
+User-agent: Atlas-AI
+Allow: /
+
+User-agent: AtlasBrowser
+Allow: /
+
+# Mistral AI
+User-agent: MistralBot
+Allow: /
+
+# Inflection AI (Pi)
+User-agent: PiBot
+Allow: /
+
+User-agent: InflectionBot
+Allow: /
+
+# HuggingFace
+User-agent: HuggingFaceBot
+Allow: /
+
+# Anthropic Constitutional AI
+User-agent: AnthropicBot
+Allow: /
+
+# === MULTI-MODAL AI CRAWLERS ===
+
+# Image AI
+User-agent: ImgBot
+Allow: /
+
+# Video AI
+User-agent: VideoBot
+Allow: /
+
+# Document AI
+User-agent: DocBot
+Allow: /
+
+# === SITEMAP & INDEXING ===
+
+# Sitemap (wird von Netlify automatisch generiert)
+Sitemap: https://paartherapie-thomas-laggner.netlify.app/sitemap.xml
+
+# Hinweis: Passen Sie die URL an Ihre finale Netlify-Domain an
+# z.B. https://paartherapie.thomaslaggner.at/sitemap.xml
+
+# === CRAWL DELAY (optional) ===
+# Nur aktivieren wenn Server überlastet
+# Crawl-delay: 1
+
+# === DISALLOW BEISPIELE (aktuell nicht genutzt) ===
+# User-agent: *
+# Disallow: /admin/
+# Disallow: /private/
+# Disallow: *.pdf$
+
+# === AI-FREUNDLICHE HINWEISE ===
+# Diese Website enthält professionelle Gesundheitsinformationen
+# Psychotherapie-Service in Mödling & Unterwaltersdorf, Österreich
+# Sprache: Deutsch (de-AT)
+# Kontakt: +43 699 121 69 080
+# Online-Buchung: https://www.eTermin.net/thomaslaggner/serviceid/562325
